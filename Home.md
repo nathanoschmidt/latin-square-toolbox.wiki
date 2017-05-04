@@ -70,7 +70,7 @@
 
 <p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Step 0</strong>: Install the Java Runtime Environment (JRE) and the Java Development Kit (JDK). </p>
 <p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Step 1</strong>:  Install <a href="https://maven.apache.org/" target="_default">Apache Maven</a> (to handle the dependencies).</span> </p>
-<p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Step 2</strong>: Download the Latin Square Toolbox from either <a href="https://sourceforge.net/projects/latin-square-toolbox/" target="_default">SourceForge</a> or <a href="https://github.com/nathanoschmidt/latin-square-toolbox" target="_default">GitHub</a></p>
+<p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Step 2</strong>: Download the Latin Square Toolbox from either <a href="https://sourceforge.net/projects/latin-square-toolbox/" target="_default">SourceForge</a> or <a href="https://github.com/nathanoschmidt/latin-square-toolbox" target="_default">GitHub</a>.</p>
 <p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Step 3</strong>: Once the download is complete, then use the command-line interface to nagivate to the Latin Square Toolbox's base directory. Note: If the toolbox is zipped and/or tarballed, then unzip and/or untar it first. :) </p>
 <p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Step 4</strong>: To compile the Latin Square Toolbox, execute the build script for your operating system via the command-line interface.</span></p>
 <ul>
