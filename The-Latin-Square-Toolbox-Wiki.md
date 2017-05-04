@@ -26,10 +26,10 @@
 <span style="font-size: 16px;">Basically, this is an algebraic way to say that every element in <em>S</em> is a symbol that appears exactly once in each row and each column of <em>S</em>'s Cayley table (which is a Latin square).</span>
 
 <span style="font-size: 16px;"><strong>Example 0</strong>: The Cayley table of the group of integers with addition modulo 5 is a prime order-5 cyclic Latin square; see image below.  </span>
-<div style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_ct.png" width="80%" /></div>
+<p align="center" style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_ct.png" width="80%" /></p>
 
 <span style="font-size: 16px;"><strong>Example 1</strong>: The LSG can generate the prime order-5 cyclic Latin square that encodes the Cayley table of the group of integers with addition modulo 5 and print it in both ordered-triple form and human-readable form; see image below. </span>
-<div style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_form-compare.png" width="80%" /></div>
+<p align="center" style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_form-compare.png" width="80%" /></p>
 
 <span style="font-size: 16px;">An order-<em>n</em> Latin square encodes the Cayley table of an order-<em>n</em> quasi-group. Thus, for every Latin square, there exists a corresponding quasi-group, and for every quasi-group, there exists a corresponding Latin square; so in this sense Latin squares and quasi-groups are equivalent! Therefore, a Latin square encodes features of its representative quasi-group, which is a fundamental algebraic structure for disciplines such as computing, cryptography, and cyber security. </span>
 
