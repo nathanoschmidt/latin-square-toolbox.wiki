@@ -12,7 +12,7 @@
 <li><span style="font-size: 16px;">Latin Square Property Checker (LSPC) </span> </li>
 </ul>
 
-<span style="font-size: 16px;">For a description summary of each tool, we invite the reader to see the Summary section of the <a href="https://sourceforge.net/p/latin-square-toolbox/git/ci/master/tree/README" target="_default">README</a>.</span>
+<span style="font-size: 16px;">For a description summary of each tool, we invite the reader to see the Summary section of the <a href="https://github.com/nathanoschmidt/latin-square-toolbox/blob/master/README" target="_default">README</a>.</span>
 
 <span style="color: red; font-size: 16px"><strong>Important Note</strong>: <em>for this version of the release, the install and clean scripts have only been implemented and tested on Linux with Bash; they are currently not available for Mac OS X and Windows</em>.</span>
 <br>
@@ -160,24 +160,34 @@
 
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 </em></span>
     
-<span style="font-size: 16px;"><strong>LSTC Usage Example 1</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print their transversal lists with LSTC use: </span>
+<span style="font-size: 16px;"><strong>LSTC Usage Example 1</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print their transversal lists with LSTC execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">   $ <em>./lsg -m ds -n 5 -s 0 &gt; output.txt </em></span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 -T </em></span>
     
-<span style="font-size: 16px;"><strong>LSTC Usage Example 2</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print each square in human-readable form (non-ordered-triple form) use: </span>
+<span style="font-size: 16px;"><strong>LSTC Usage Example 2</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print each square in human-readable form (non-ordered-triple form) execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 0 &gt; output.txt </em> </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 -T -r </em></span>
     
-<span style="font-size: 16px;"><strong>LSTC Usage Example 3</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print a job report summary with LSTC use: </span>
+<span style="font-size: 16px;"><strong>LSTC Usage Example 3</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print a job report summary with LSTC execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 0 &gt; output.txt </em> </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 -j </em></span>
 
-<span style="font-size: 16px;"><strong>LSTC Usage Example 4</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals, print their transversal heat maps, and print a job report summary with LSTC use: </span>
+<span style="font-size: 16px;"><strong>LSTC Usage Example 4</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals, print their transversal heat maps, and print a job report summary with LSTC execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 0 &gt; output.txt </em> </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 -j -h  </em></span>
     
-<span style="font-size: 16px;"><strong>LSTC Usage Example 5</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals (but be "quiet" and not print each individual square along with its transversal count) and print a job report summary with LSTC use: </span>
+<span style="font-size: 16px;"><strong>LSTC Usage Example 5</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals (but be "quiet" and not print each individual square along with its transversal count) and print a job report summary with LSTC execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 0 &gt; output.txt </em> </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 -j -q </em></span>
 <br>
 
@@ -185,19 +195,22 @@
 <span align="center">In order to determine which squares stored in an input file (with the ordered-triple format) satisfy the Latin Square Property, the general usage for the LSPC is:</span>
 <p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lspc.png" width=100%" /></p>
 
-<span style="font-size: 16px;"><strong>LSPC Usage Example 0</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares use: </span>
+<span style="font-size: 16px;"><strong>LSPC Usage Example 0</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lspc -f squares.txt -n 5 </em></span>
 
-<span style="font-size: 16px;"><strong>LSPC Usage Example 1</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares and print the job report summary use: </span>
+<span style="font-size: 16px;"><strong>LSPC Usage Example 1</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares and print the job report summary execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lspc -f squares.txt -n 5 -j </em></span>
     
-<span style="font-size: 16px;"><strong>LSPC Usage Example 2</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares, print the squares in human-readable form, and print the job report summary use:</span>
+<span style="font-size: 16px;"><strong>LSPC Usage Example 2</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares, print the squares in human-readable form, and print the job report summary execute:</span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lspc -f squares.txt -n 5 -j -r </em></span>
 <br>
 
 # Additional Information
 
-<span style="font-size: 16px;">For more detailed information, we recommend that the reader see the Latin Square Toolbox's <a href="https://sourceforge.net/p/latin-square-toolbox/git/ci/master/tree/README" target="_default">README</a> and corresponding <a href="http://scholarworks.boisestate.edu/td/1223" target="_default">thesis</a>.</span>
+<span style="font-size: 16px;">For more detailed information, we recommend that the reader see the Latin Square Toolbox's <a href="https://github.com/nathanoschmidt/latin-square-toolbox/blob/master/README" target="_default">README</a> and corresponding <a href="http://scholarworks.boisestate.edu/td/1223" target="_default">thesis</a>.</span>
 <br>
 
 # License
