@@ -1,10 +1,8 @@
 # What is the Latin Square Toolbox?
 
 <span style="font-size: 16px;">The <em>Latin Square Toolbox</em> contains software tools for efficiently generating Latin squares and counting their transversals with various user-configurable options. It was built by Nathan Schmidt and Will Unger for the research thesis:</span>
-[I'm an inline-style link](Schmidt, Nathan O., "Latin Squares and Their Applications to  Cryptography", 2016.
-
-<em>Boise State University Theses and Dissertations</em>. 1223.)
-<a href="http://scholarworks.boisestate.edu/td/1223" target="_default">
+[Schmidt, Nathan O., "Latin Squares and Their Applications to  Cryptography", 2016.
+<em>Boise State University Theses and Dissertations</em>. 1223.](http://scholarworks.boisestate.edu/td/1223 "Latin Squares and Their Applications to  Cryptography")
 
      <span style="text-indent: 10%; display:inline-block; font-size: 16px;"> Schmidt, Nathan O., "Latin Squares and Their Applications to  Cryptography" (2016). </span>
      <span style="text-indent: 10%; display:inline-block; font-size: 16px;"><em>Boise State University Theses and Dissertations</em>. 1223. </span></a>
