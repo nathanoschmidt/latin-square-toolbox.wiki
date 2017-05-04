@@ -5,11 +5,6 @@
 <a href="http://scholarworks.boisestate.edu/td/1223" target="_default">Schmidt, Nathan O., "Latin Squares and Their Applications to  Cryptography" (2016). <br>
 <em>Boise State University Theses and Dissertations</em>. 1223.</a>
 
-
-[Schmidt, Nathan O., "Latin Squares and Their Applications to  Cryptography", 2016.
-<em>Boise State University Theses and Dissertations</em>. 1223.](http://scholarworks.boisestate.edu/td/1223 "Latin Squares and Their Applications to  Cryptography")
-
-
 <span style="font-size: 16px;">This open source release aims to help educate folks on Latin squares and their important applications to cryptography. This version contains three tools: </span>
 <ul>
 <li><span style="font-size: 16px;">Latin Square Generator (LSG) </span> </li>
