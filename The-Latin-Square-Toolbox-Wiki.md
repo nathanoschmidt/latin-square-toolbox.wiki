@@ -26,7 +26,7 @@
 <span style="font-size: 16px;">Basically, this is an algebraic way to say that every element in <em>S</em> is a symbol that appears exactly once in each row and each column of <em>S</em>'s Cayley table (which is a Latin square).</span>
 
 <span style="font-size: 16px;"><strong>Example 0</strong>: The Cayley table of the group of integers with addition modulo 5 is a prime order-5 cyclic Latin square; see image below.  </span>
-<p align="center" style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_ct.png" width="80%" /></p>
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_ct.png" width="80%" /></p>
 
 <span style="font-size: 16px;"><strong>Example 1</strong>: The LSG can generate the prime order-5 cyclic Latin square that encodes the Cayley table of the group of integers with addition modulo 5 and print it in both ordered-triple form and human-readable form; see image below. </span>
 <p align="center" style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_form-compare.png" width="80%" /></p>
@@ -34,12 +34,12 @@
 <span style="font-size: 16px;">An order-<em>n</em> Latin square encodes the Cayley table of an order-<em>n</em> quasi-group. Thus, for every Latin square, there exists a corresponding quasi-group, and for every quasi-group, there exists a corresponding Latin square; so in this sense Latin squares and quasi-groups are equivalent! Therefore, a Latin square encodes features of its representative quasi-group, which is a fundamental algebraic structure for disciplines such as computing, cryptography, and cyber security. </span>
 
 <span style="font-size: 16px;"><strong>Table 0</strong>: Today the number of Latin squares is known up to order-11 and is given by the <a href="https://oeis.org/A002860" target="_default">OEIS Sequence A002860</a>; see table below. </span>
-<p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/number_ls.png" width="60%" /></p>
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/number_ls.png" width="60%" /></p>
 
 <span style="font-size: 16px;">Certain quasi-groups, such as groups and finite fields, are used to construct cryptographic systems such as hash functions or encryption algorithms. For example, such cryptographic systems may be used to protect your passwords, web traffic, and privacy, etc. Certain features of such algebraic structures can impact the computational security of systems. In today's world, it is no secret that cryptography and cyber security are super important! Thus, to create and maintain strong cryptographic systems, it is essential for folks to use the scientific method and the mathematical method to construct and evaluate cryptographic systems and the underlying algebraic structures used to build these systems. It turns out that analyzing a Latin square is equivalent to analyzing its representative quasi-group (and vice-versa).</span>
 
 <span style="font-size: 16px;"><strong>Example 2</strong>: The LSG generates and prints a prime power order-3<sup>2</sup> super-symmetric Latin square that encodes the order-3<sup>2</sup> finite field; see image below. </span>
-<p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/finite_field_p2_d3.png" width="80%" /></p>
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/finite_field_p2_d3.png" width="80%" /></p>
 
 <span style="font-size: 16px;"><strong>Example 3</strong>: The LSG SS mode's recursive lifting-and-merging algorithm applies self-similarity to generate a prime power order-<em>p</em><sup><em>d</em></sup> super-symmetric Latin square. Here, prime order-3 cyclic Latin squares are used as "building blocks" to construct larger prime power order-3<sup>2</sup> and order-3<sup>3</sup> super-symmetric Latin squares that are self-similar; see images below.</span>
 <p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/supersymmetric_ls_p3_d2.png" width="50%" />
