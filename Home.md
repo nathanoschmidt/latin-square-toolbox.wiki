@@ -152,7 +152,7 @@
 <span style="font-size: 16px;">In order to count the number of transversals in Latin squares stored in an input file (with the ordered-triple format), the general usage for the LSTC is:</span>
 <p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lstc.png" width="100%" /></p>
 
-<span style="font-size: 16px;"><strong>Note</strong>: The LSG and LSTC both have the ability to count the transversals of Latin squares, but they differ in that the LSG can only count transversals "on the fly" as it generates each Latin square, whereas the LSTC counts the transversals of Latin squares that stored in an input file (with an ordered-triple format) containing the default redirected output of the LSG. </span>
+<span style="font-size: 16px;"><strong>Note</strong>: The LSG and LSTC both have the ability to count the transversals of Latin squares, but they differ in that the LSG can only count transversals "on the fly" as it generates each Latin square, whereas the LSTC counts the transversals of Latin squares that are stored in an input file (with an ordered-triple format) containing the default redirected output of the LSG. </span>
 
 <span style="font-size: 16px;"><strong>LSTC Usage Example 0</strong>: To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals with LSTC execute:  </span>
 
