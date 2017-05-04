@@ -95,43 +95,56 @@
 <span style="font-size: 16px;">In order to generate Latin squares, the general usage for the LSG is:</span>
 <p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lsg.png" width="100%" /></p>
 
-<span style="font-size: 16px;"><strong>LSG Usage Example 0</strong>: To generate a data set with <em>all</em> order-5 Latin squares use: </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 0</strong>: To generate a data set with <em>all</em> order-5 Latin squares execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;"> $ <em>./lsg -m ds -n 5 -s 0 </em></span>
         
-<span style="font-size: 16px;"><strong>LSG Usage Example 1</strong>: To generate a data set with 1 order-5 Latin square use: </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 1</strong>: To generate a data set with 1 order-5 Latin square execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 1    </em></span>
         
-<span style="font-size: 16px;"><strong>LSG Usage Example 2</strong>: To generate a data set with 60 order-5 Latin squares use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 2</strong>: To generate a data set with 60 order-5 Latin squares execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 60  </em></span>
 
-<span style="font-size: 16px;"><strong>LSG Usage Example 3</strong>: To generate a data set with 60 order-5 Latin squares via preloading use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 3</strong>: To generate a data set with 60 order-5 Latin squares via preloading execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m dsp -n 5 -s 60  </em></span>
     
-<span style="font-size: 16px;"><strong>LSG Usage Example 4</strong>: To generate a single prime order-5 cyclic Latin square use: </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 4</strong>: To generate a single prime order-5 cyclic Latin square execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ss -p 5 -d 1  </em></span>
     
-<span style="font-size: 16px;"><strong>LSG Usage Example 5</strong>: To generate a single prime power order-3<sup>2</sup> super-symmetric Latin square use: </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 5</strong>: To generate a single prime power order-3<sup>2</sup> super-symmetric Latin square execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ss -p 3 -d 2  </em></span>
  
-<span style="font-size: 16px;"><strong>LSG Usage Example 6</strong>: To generate a single prime power order-3<sup>2</sup> super-symmetric Latin square and count its transversals use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 6</strong>: To generate a single prime power order-3<sup>2</sup> super-symmetric Latin square and count its transversals execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em> ./lsg -m ss -p 3 -d 2 -t  </em></span>
  
-<span style="font-size: 16px;"><strong>LSG Usage Example 7</strong>: To generate a single prime power order-3<sup>2</sup> super-symmetric Latin square, count its transversals, and print its transversal list use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 7</strong>: To generate a single prime power order-3<sup>2</sup> super-symmetric Latin square, count its transversals, and print its transversal list execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ss -p 3 -d 2 -T  </em></span>
 
-<span style="font-size: 16px;"><strong>LSG Usage Example 8</strong>: To generate a data set with 60 order-5 Latin squares and count the transversals for each use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 8</strong>: To generate a data set with 60 order-5 Latin squares and count the transversals for each execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 60 -t  </em></span>
   
-<span style="font-size: 16px;"><strong>LSG Usage Example 9</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, and print the transversal list for each use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 9</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, and print the transversal list for each execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 60 -T  </em></span>
     
-<span style="font-size: 16px;"><strong>LSG Usage Example 10</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, print the transversal list for each, and print the job report summary use:  </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 10</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, print the transversal list for each, and print the job report summary execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 60 -T -j  </em></span>
     
-<span style="font-size: 16px;"><strong>LSG Usage Example 11</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, print the transversal list for each, print each square in human-readable form (non-ordered-triple form), and print the job report summary use: </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 11</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, print the transversal list for each, print each square in human-readable form (non-ordered-triple form), and print the job report summary execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 60 -T -j -r </em></span>
     
-<span style="font-size: 16px;"><strong>LSG Usage Example 12</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, print the transversal list for each, print the transversal heat maps for each, and print the job report summary use: </span>
+<span style="font-size: 16px;"><strong>LSG Usage Example 12</strong>: To generate a data set with 60 order-5 Latin squares, count the transversals for each, print the transversal list for each, print the transversal heat maps for each, and print the job report summary execute: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 60 -T -j -h </em></span>
 <br>
 
@@ -141,8 +154,10 @@
 
 <span style="font-size: 16px;"><strong>Note</strong>: The LSG and LSTC both have the ability to count the transversals of Latin squares, but they differ in that the LSG can only count transversals "on the fly" as it generates each Latin square, whereas the LSTC counts the transversals of Latin squares that stored in an input file (with an ordered-triple format) containing the default redirected output of the LSG. </span>
 
-<span style="font-size: 16px;"><strong>LSTC Usage Example 0</strong>: To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals with LSTC use:  </span>
+<span style="font-size: 16px;"><strong>LSTC Usage Example 0</strong>: To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals with LSTC execute:  </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lsg -m ds -n 5 -s 0 &gt; output.txt </em> </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">    $ <em>./lstc -f output.txt -n 5 </em></span>
     
 <span style="font-size: 16px;"><strong>LSTC Usage Example 1</strong>:  To generate a data set with <em>all</em> order-5 Latin squares with LSG and then count their transversals and print their transversal lists with LSTC use: </span>
