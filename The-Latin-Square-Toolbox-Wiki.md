@@ -42,7 +42,7 @@
 <p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/finite_field_p2_d3.png" width="80%" /></p>
 
 <span style="font-size: 16px;"><strong>Example 3</strong>: The LSG SS mode's recursive lifting-and-merging algorithm applies self-similarity to generate a prime power order-<em>p</em><sup><em>d</em></sup> super-symmetric Latin square. Here, prime order-3 cyclic Latin squares are used as "building blocks" to construct larger prime power order-3<sup>2</sup> and order-3<sup>3</sup> super-symmetric Latin squares that are self-similar; see images below.</span>
-<p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/supersymmetric_ls_p3_d2.png" width="50%" />
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/supersymmetric_ls_p3_d2.png" width="50%" />
 <img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/supersymmetric_ls_p3_d3.png" width="80%" /
 </p>
 
@@ -53,9 +53,9 @@
 <span style="font-size: 16px;"><strong>Definition</strong>: A <em>transversal</em> of a Latin square is a set of entries which includes exactly one entry from each row and column, and one of each symbol. </span>
 
 <span style="font-size: 16px;"><strong>Example 4</strong>: This prime order-5 cyclic Latin square encodes the group of integers with addition modulo 5 and the 5 entries for one of its transversals is marked in green parentheses; see image below. Can the reader find any of the other transersals?</span>
-<p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_transversal.png" width="40%" /></p>
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/order5_ls_transversal.png" width="40%" /></p>
 
-<span style="font-size: 16px;"><strong>Example 5</strong>: The LSG generates an order-5 Latin square and counts the number of its transversals to obtain 15, which turns out to be the maximum transversal count for any order-5 Latin square. In this case, the LSG also explicitly lists the 15 transversals in ordered-triple form; see image below.</span><p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/toolbox_lsg_v1-10_ss_p5_d1.png" width="80%" /></p>
+<span style="font-size: 16px;"><strong>Example 5</strong>: The LSG generates an order-5 Latin square and counts the number of its transversals to obtain 15, which turns out to be the maximum transversal count for any order-5 Latin square. In this case, the LSG also explicitly lists the 15 transversals in ordered-triple form; see image below.</span><p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/toolbox_lsg_v1-10_ss_p5_d1.png" width="80%" /></p>
 
 <span style="font-size: 16px;">More specifically, the <em>number of transversals</em> in a Latin square is a <em>key</em> feature of interest when evaluating the computational security of a cryptographic system. The question regarding the existence of transversals in Latin squares that encode the Cayley tables of algebraic structures is far from being resolved and is an area of active investigation. It is known that counting the pairs of permutations over a finite field whose point-wise sum is also a permutation is equivalent to counting the transversals of a Latin square that encodes the Cayley table of the finite field's addition group.</span>
 
@@ -88,7 +88,7 @@
 
 ## Latin Square Generator Tool (LSG)
 <span style="font-size: 16px;">In order to generate Latin squares, the general usage for the LSG is:</span>
-<p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lsg.png" width="100%" /></p>
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lsg.png" width="100%" /></p>
 
 <span style="font-size: 16px;"><strong>LSG Usage Example 0</strong>: To generate a data set with <em>all</em> order-5 Latin squares use: </span>
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;"> $ <em>./lsg -m ds -n 5 -s 0 </em></span>
@@ -132,7 +132,7 @@
 
 ## Latin Square Transversal Counter Tool (LSTC)
 <span style="font-size: 16px;">In order to count the number of transversals in Latin squares stored in an input file (with the ordered-triple format), the general usage for the LSTC is:</span>
-<p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lstc.png" width="100%" /></p>
+<p align="center"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lstc.png" width="100%" /></p>
 
 <span style="font-size: 16px;"><strong>Note</strong>: The LSG and LSTC both have the ability to count the transversals of Latin squares, but they differ in that the LSG can only count transversals "on the fly" as it generates each Latin square, whereas the LSTC counts the transversals of Latin squares that stored in an input file (with an ordered-triple format) containing the default redirected output of the LSG. </span>
 
@@ -162,7 +162,7 @@
 <br>
 
 ##  Latin Square Property Checker Tool (LSPC)
-<span style="font-size: 16px;">In order to determine which squares stored in an input file (with the ordered-triple format) satisfy the Latin Square Property, the general usage for the LSPC is:</span>
+<span align="center">In order to determine which squares stored in an input file (with the ordered-triple format) satisfy the Latin Square Property, the general usage for the LSPC is:</span>
 <p style="text-align:center;"><img src="https://sourceforge.net/p/latin-square-toolbox/wiki/The%20Latin%20Square%20Toolbox%20Wiki/attachment/usage_lspc.png" width=100%" /></p>
 
 <span style="font-size: 16px;"><strong>LSPC Usage Example 0</strong>: To determine which order-5 squares in a file named "squares.txt" are actually Latin squares use: </span>
