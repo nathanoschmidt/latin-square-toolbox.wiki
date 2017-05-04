@@ -7,9 +7,9 @@
 
 <span style="font-size: 16px;">This open source release aims to help educate folks on Latin squares and their important applications to cryptography. This version contains three tools: </span>
 <ul>
-<li><span style="text-indent: 10%; display:inline-block; font-size: 16px;">0. Latin Square Generator (LSG) </span> </li>
-<li><span style="text-indent: 10%; display:inline-block; font-size: 16px;">1. Latin Square Transversal Counter (LSTC) </span> </li>
-<li><span style="text-indent: 10%; display:inline-block; font-size: 16px;">2. Latin Square Property Checker (LSPC) </span> </li>
+<li><span style="font-size: 16px;">Latin Square Generator (LSG) </span> </li>
+<li><span style="font-size: 16px;">Latin Square Transversal Counter (LSTC) </span> </li>
+<li><span style="font-size: 16px;">Latin Square Property Checker (LSPC) </span> </li>
 </ul>
 
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">0. Latin Square Generator (LSG) </span>
