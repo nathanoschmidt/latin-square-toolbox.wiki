@@ -12,12 +12,6 @@
 <li><span style="font-size: 16px;">Latin Square Property Checker (LSPC) </span> </li>
 </ul>
 
-<span style="text-indent: 10%; display:inline-block; font-size: 16px;">0. Latin Square Generator (LSG) </span>
-
-<span style="text-indent: 10%; display:inline-block; font-size: 16px;">1. Latin Square Transversal Counter (LSTC) </span>
-
-<span style="text-indent: 10%; display:inline-block; font-size: 16px;">2. Latin Square Property Checker (LSPC) </span>
-
 <span style="font-size: 16px;">For a description summary of each tool, we invite the reader to see the Summary section of the <a href="https://sourceforge.net/p/latin-square-toolbox/git/ci/master/tree/README" target="_default">README</a>.</span>
 
 <span style="color: red; font-size: 16px"><strong>Important Note</strong>: <em>for this version of the release, the install and clean scripts have only been implemented and tested on Linux with Bash; they are currently not available for Mac OS X and Windows</em>.</span>
