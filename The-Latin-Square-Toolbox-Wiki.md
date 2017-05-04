@@ -1,12 +1,16 @@
 # What is the Latin Square Toolbox?
 
-<span style="font-size: 16px;">The <em>Latin Square Toolbox</em> contains software tools for efficiently generating Latin squares and counting their transversals with various user-configurable options. It was built by Nathan Schmidt and Will Unger for the research thesis:</span><a href="http://scholarworks.boisestate.edu/td/1223" target="_default"> 
+<span style="font-size: 16px;">The <em>Latin Square Toolbox</em> contains software tools for efficiently generating Latin squares and counting their transversals with various user-configurable options. It was built by Nathan Schmidt and Will Unger for the research thesis:</span><a href="http://scholarworks.boisestate.edu/td/1223" target="_default">
+
      <span style="text-indent: 10%; display:inline-block; font-size: 16px;"> Schmidt, Nathan O., "Latin Squares and Their Applications to  Cryptography" (2016). </span>
      <span style="text-indent: 10%; display:inline-block; font-size: 16px;"><em>Boise State University Theses and Dissertations</em>. 1223. </span></a>
      
 <span style="font-size: 16px;">This open source release aims to help educate folks on Latin squares and their important applications to cryptography. This version contains three tools: </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">0. Latin Square Generator (LSG) </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">1. Latin Square Transversal Counter (LSTC) </span>
+
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;">2. Latin Square Property Checker (LSPC) </span>
 
 <span style="font-size: 16px;">For a description summary of each tool, we invite the reader to see the Summary section of the <a href="https://sourceforge.net/p/latin-square-toolbox/git/ci/master/tree/README" target="_default">README</a>.</span>
