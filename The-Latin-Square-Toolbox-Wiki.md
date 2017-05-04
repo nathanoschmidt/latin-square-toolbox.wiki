@@ -80,8 +80,9 @@
 </ul>
 <span style="text-indent: 10%; display:inline-block; font-size: 16px;"> If all goes well, then the toolbox should be compiled and and ready to go! :D </span>
 <br>
+<br>
 
-<p style="text-indent: 10%; display:inline-block; font-size: 16px;"><strong>Uninstall Step</strong>: To clean/remove the Latin Square Toolbox's compiled jars, Javadocs, and scripts, execute the clean script for your operating system via the command-line interface.</p>
+<p font-size: 16px;"><strong>Uninstall Step</strong>: To clean/remove the Latin Square Toolbox's compiled jars, Javadocs, and scripts, execute the clean script for your operating system via the command-line interface.</p>
 <ul>
 <li><span style="font-size: 16px;">0. For Linux execute: $  <em>./linux_clean.sh</em></span> </li>
 <li><span style="font-size: 16px;">For Mac OS X execute: </span><span style="color: red; font-size: 16px;"><em> not yet implemented</em></span> </li>
